@@ -1,0 +1,4 @@
+# logs.txt — Application Log File
+# Generated automatically by the Realtime Source Code Analyzer service.
+# This file is written to on every request and analysis call.
+# Do NOT delete this file; it is required by the logging configuration in app.py.

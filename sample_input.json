@@ -1,0 +1,5 @@
+{
+  "language": "python",
+  "code": "def add(a,b):\n    return a+b\n\ndef add(a,b):\n    return a+b\n\ndef VeryLongFunctionName(x, y, z, w):\n    if x > 0:\n        if y > 0:\n            if z > 0:\n                result = x + y + z\n                if result > 100:\n                    return result * 2\n                elif result > 50:\n                    return result\n                else:\n                    return 0\n            else:\n                return -1\n        else:\n            return -2\n    else:\n        return -3\n",
+  "context": "Sample Python code with intentional issues for testing the analyzer"
+}
