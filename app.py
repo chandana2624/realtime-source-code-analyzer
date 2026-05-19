@@ -30,6 +30,7 @@ from pydantic import ValidationError
 
 from analyzer import analyze_code, SUPPORTED_LANGUAGES
 from validator import CodeAnalysisRequest, CodeAnalysisResponse, HealthResponse
+from prometheus_fastapi_instrumentator import Instrumentator
 
 
 # ─────────────────────────────────────────────
@@ -69,6 +70,12 @@ app = FastAPI(
         "name": "MIT",
     },
 )
+
+# ─────────────────────────────────────────────
+# MONITORING SETUP
+# ─────────────────────────────────────────────
+
+Instrumentator().instrument(app).expose(app, endpoint="/metrics")
 
 
 # ─────────────────────────────────────────────
